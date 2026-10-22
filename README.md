@@ -1,13 +1,13 @@
 # Max/MSP Patches, Abstractions, Externals, RNBO, VSTs, and Ableton Max for Live 
 
-## br.utility.stereo.2.2
+## br.utility.stereo.2.3
    
 By Brian Riordan  
 guaguanco127 [at] gmail [dot] com  
 brianriordanmusic [at] gmail [dot] com  
 [https://www.brianriordanmusic.com/](https://www.brianriordanmusic.com/) 
   
-Repository for br.utility.stereo.2.2, with all related files, can be found here: [https://github.com/guaguanco127/br.utility.stereo](https://github.com/guaguanco127/br.utility.stereo)  
+Repository for br.utility.stereo.2.3, with all related files, can be found here: [https://github.com/guaguanco127/br.utility.stereo](https://github.com/guaguanco127/br.utility.stereo)  
 Additional programs can be found here: [https://github.com/guaguanco127/br.max](https://github.com/guaguanco127/br.max)
 
 These files were created with Max 9, or RNBO.
@@ -15,6 +15,7 @@ These files were created with Max 9, or RNBO.
 ## Links
 
 [About](#About)  
+[What's new in 2.3](#New23)  
 [Max/MSP Abstraction](https://github.com/guaguanco127/br.utility.stereo/tree/main/MaxMSP%20Abstraction) To use as an abstraction within Max/MSP   
 [Max/MSP RNBO for External or VST](https://github.com/guaguanco127/br.utility.stereo/tree/main/RNBO%20Patchers%20for%20External%20or%20VST) To build your own Max external, or a VST or AU audio plugin (needs RNBO)  
 [Ableton Max for Live Device](https://github.com/guaguanco127/br.utility.stereo/tree/main/Ableton%20Max%20For%20Live) To use inside of Ableton Suite   
@@ -40,6 +41,10 @@ Width works on mid and side: it leaves the mid alone and scales the side. 0 remo
 Both modes leave a centered signal exactly as it is.  
 **Balance** (default, works like Ableton Utility's Balance): pan right and the left channel fades out while the right stays at full level. Never louder than the input, but at the edge the far channel is gone.  
 **Dual:** the left and right channels are each panned and summed, so panning right folds the left channel into the right side. Nothing is lost, but the near side gets louder: up to +6 dB for material that is the same on both sides, about +3 dB for wide material.
+
+## <a name="New23"></a>What's new in 2.3
+
+- **Readable dials in the Max for Live device:** the dials' values and needles are now white, so they stand out on the black panel (with Live's default theme they were dark and hard to read). The abstraction, RNBO patch and sound are unchanged; every file now has the version 2.3.
 
 ## <a name="New22"></a>What's new in 2.2
 
@@ -68,9 +73,9 @@ Both modes leave a centered signal exactly as it is.
 
 | File | What it is |
 |---|---|
-| br.utility.stereo.2.2 | No UI. The plain object to patch with |
-| br.utility.stereo.ui.2.2 | With Mode and Pan Mode menus and Pan and Width dials, ready for a [bpatcher] |
-| _br.utility.stereo.example.2.2 | Example patch: open this first |
+| br.utility.stereo.2.3 | No UI. The plain object to patch with |
+| br.utility.stereo.ui.2.3 | With Mode and Pan Mode menus and Pan and Width dials, ready for a [bpatcher] |
+| _br.utility.stereo.example.2.3 | Example patch: open this first |
 
 The UI version contains the plain version and has the same inlets and audio outlets (plus State last), so either swaps in without rewiring. Open the UI version in patching mode for comments on how it is built.
 

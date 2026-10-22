@@ -1,11 +1,11 @@
-# Ableton Max for Live device: br.utility.stereo.2.2  
+# Ableton Max for Live device: br.utility.stereo.2.3  
    
 By Brian Riordan  
 guaguanco127 [at] gmail [dot] com  
 brianriordanmusic [at] gmail [dot] com  
 [https://www.brianriordanmusic.com/](https://www.brianriordanmusic.com/) 
   
-Repository for br.utility.stereo.2.2, with all related files, can be found here: [https://github.com/guaguanco127/br.utility.stereo](https://github.com/guaguanco127/br.utility.stereo)  
+Repository for br.utility.stereo.2.3, with all related files, can be found here: [https://github.com/guaguanco127/br.utility.stereo](https://github.com/guaguanco127/br.utility.stereo)  
 Additional programs can be found here: [https://github.com/guaguanco127/br.max](https://github.com/guaguanco127/br.max)
 
 These files were created with Max 9.
@@ -13,6 +13,7 @@ These files were created with Max 9.
 ## Table of Contents 
 
 [About](#About)  
+[What's new in 2.3](#New23)  
 [What is a Max for Live Device?](#M4L)  
 [How To Install](#Install)  
 
@@ -38,6 +39,10 @@ Both modes leave a centered signal exactly as it is.
 **Balance** (default, works like Ableton Utility's Balance): pan right and the left channel fades out while the right stays at full level. Never louder than the input, but at the edge the far channel is gone.  
 **Dual:** the left and right channels are each panned and summed, so panning right folds the left channel into the right side. Nothing is lost, but the near side gets louder: up to +6 dB for material that is the same on both sides, about +3 dB for wide material.
 
+## <a name="New23"></a>What's new in 2.3
+
+- **Readable dials in the Max for Live device:** the dials' values and needles are now white, so they stand out on the black panel (with Live's default theme they were dark and hard to read). The abstraction, RNBO patch and sound are unchanged; every file now has the version 2.3.
+
 ## <a name="M4L"></a>What Is a Max For Live Device?
 
 Max For Live brings the power and flexibility of Max to Ableton Live. Max For Live gives you access to hundreds of exclusive custom plug-ins (Live Devices) as well as the tools to build your own. These can be MIDI and audio effects, audio and video synthesizers, 3D Jitter visuals, as well as tools that interact with the Live application itself, via the Live API.
@@ -49,7 +54,7 @@ Max For Live brings the power and flexibility of Max to Ableton Live. Max For Li
 2. For Mac:  
 Go to your user folder  
 Then Music > Ableton > User Library > Presets > Audio Effects > Max Audio Effect  
-Copy br.utility.stereo.2.2.amxd into that folder
+Copy br.utility.stereo.2.3.amxd into that folder
 
 3. For Windows: \Users\[username]\Documents\Ableton\User Library\Presets\Audio Effects\Max Audio Effect  
   

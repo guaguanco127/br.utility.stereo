@@ -18,7 +18,7 @@
         "openrectmode": 0,
         "openinpresentation": 1,
         "devicewidth": 72.0,
-        "description": "br.utility.stereo.ui.2.2 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
+        "description": "br.utility.stereo.ui.2.3 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
         "boxes": [
             {
                 "box": {
@@ -84,7 +84,7 @@
                         421.0,
                         33.0
                     ],
-                    "text": "br.utility.stereo.ui.2.2 -- Created by Brian Riordan, guaguanco127@gmail.com\nhttps://github.com/guaguanco127/"
+                    "text": "br.utility.stereo.ui.2.3 -- Created by Brian Riordan, guaguanco127@gmail.com\nhttps://github.com/guaguanco127/"
                 }
             },
             {
@@ -396,7 +396,7 @@
                         150.0,
                         22.0
                     ],
-                    "text": "br.utility.stereo.2.2"
+                    "text": "br.utility.stereo.2.3"
                 }
             },
             {
@@ -432,7 +432,7 @@
                         360.0,
                         47.0
                     ],
-                    "text": "[br.utility.stereo.2.2] is the real object: open it to see the gen~ inside. This file only adds the controls, so you can also patch the core directly and drive Pan or Width with a signal (an LFO)."
+                    "text": "[br.utility.stereo.2.3] is the real object: open it to see the gen~ inside. This file only adds the controls, so you can also patch the core directly and drive Pan or Width with a signal (an LFO)."
                 }
             },
             {
@@ -474,7 +474,7 @@
             {
                 "box": {
                     "angle": 270.0,
-                    "annotation": "br.utility.stereo.ui.2.2 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
+                    "annotation": "br.utility.stereo.ui.2.3 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
                     "background": 1,
                     "bgcolor": [
                         0.0,
@@ -482,7 +482,7 @@
                         0.0,
                         1.0
                     ],
-                    "hint": "br.utility.stereo.ui.2.2 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
+                    "hint": "br.utility.stereo.ui.2.3 -- Created by Brian Riordan, guaguanco127@gmail.com -- https://github.com/guaguanco127/",
                     "id": "obj-panel",
                     "maxclass": "panel",
                     "mode": 0,
