@@ -455,21 +455,20 @@
                                             },
                                             "classnamespace": "dsp.gen",
                                             "rect": [
-                                                -387.0,
-                                                -966.0,
-                                                1492.0,
-                                                725.0
+                                                100.0,
+                                                100.0,
+                                                1116.0,
+                                                900.0
                                             ],
                                             "boxes": [
                                                 {
                                                     "box": {
                                                         "maxclass": "newobj",
                                                         "text": "in 1 @comment \"Left In (Signal)\"",
-                                                        "linecount": 2,
                                                         "patching_rect": [
                                                             20.0,
                                                             20.0,
-                                                            165.0,
+                                                            189.0,
                                                             22.0
                                                         ],
                                                         "outlettype": [
@@ -486,11 +485,10 @@
                                                     "box": {
                                                         "maxclass": "newobj",
                                                         "text": "in 2 @comment \"Right In (Signal)\"",
-                                                        "linecount": 2,
                                                         "patching_rect": [
-                                                            195.0,
+                                                            224.0,
                                                             20.0,
-                                                            165.0,
+                                                            197.0,
                                                             22.0
                                                         ],
                                                         "outlettype": [
@@ -509,10 +507,10 @@
                                                         "text": "in 3 @comment \"Mode (Signal/Int) 0 Stereo, 1 Swap, 2 Left, 3 Right, 4 Mid, 5 Side. 10 ms crossfade. Default 0\"",
                                                         "linecount": 4,
                                                         "patching_rect": [
-                                                            370.0,
+                                                            436.0,
                                                             20.0,
-                                                            165.0,
-                                                            22.0
+                                                            200.0,
+                                                            62.0
                                                         ],
                                                         "outlettype": [
                                                             ""
@@ -530,10 +528,10 @@
                                                         "text": "in 4 @comment \"Pan (Signal/Float) -100. to 100., 0 = center. Default 0\"",
                                                         "linecount": 3,
                                                         "patching_rect": [
-                                                            545.0,
+                                                            651.0,
                                                             20.0,
-                                                            165.0,
-                                                            22.0
+                                                            200.0,
+                                                            49.0
                                                         ],
                                                         "outlettype": [
                                                             ""
@@ -549,12 +547,12 @@
                                                     "box": {
                                                         "maxclass": "newobj",
                                                         "text": "in 5 @comment \"Width (Signal/Float) 0. to 200. 0 = mono, 100 = unchanged, 200 = wider. Default 100\" @default 100",
-                                                        "linecount": 5,
+                                                        "linecount": 4,
                                                         "patching_rect": [
-                                                            720.0,
+                                                            866.0,
                                                             20.0,
-                                                            165.0,
-                                                            22.0
+                                                            200.0,
+                                                            62.0
                                                         ],
                                                         "outlettype": [
                                                             ""
@@ -572,10 +570,10 @@
                                                         "text": "in 6 @comment \"Pan Mode (Signal/Int) 0 = Balance (like Ableton Utility), 1 = Dual (both channels panned, nothing lost). Default 0\"",
                                                         "linecount": 5,
                                                         "patching_rect": [
-                                                            895.0,
-                                                            20.0,
-                                                            165.0,
-                                                            22.0
+                                                            701.0,
+                                                            158.0,
+                                                            200.0,
+                                                            76.0
                                                         ],
                                                         "outlettype": [
                                                             ""
@@ -592,7 +590,7 @@
                                                         "maxclass": "codebox",
                                                         "patching_rect": [
                                                             20.0,
-                                                            70.0,
+                                                            259.0,
                                                             700.0,
                                                             900.0
                                                         ],
@@ -615,8 +613,8 @@
                                                         "text": "out 1 @comment \"Left Out (Signal)\"",
                                                         "patching_rect": [
                                                             20.0,
-                                                            990.0,
-                                                            200.0,
+                                                            1189.0,
+                                                            205.0,
                                                             22.0
                                                         ],
                                                         "id": "obj-out1",
@@ -630,11 +628,10 @@
                                                     "box": {
                                                         "maxclass": "newobj",
                                                         "text": "out 2 @comment \"Right Out (Signal)\"",
-                                                        "linecount": 2,
                                                         "patching_rect": [
-                                                            380.0,
-                                                            990.0,
-                                                            200.0,
+                                                            701.0,
+                                                            1189.0,
+                                                            213.0,
                                                             22.0
                                                         ],
                                                         "id": "obj-out2",
@@ -691,6 +688,12 @@
                                                         "destination": [
                                                             "obj-code",
                                                             4
+                                                        ],
+                                                        "midpoints": [
+                                                            875.5,
+                                                            133.0,
+                                                            574.3,
+                                                            133.0
                                                         ]
                                                     }
                                                 },
@@ -703,6 +706,12 @@
                                                         "destination": [
                                                             "obj-code",
                                                             3
+                                                        ],
+                                                        "midpoints": [
+                                                            660.5,
+                                                            121.0,
+                                                            438.1,
+                                                            121.0
                                                         ]
                                                     }
                                                 },
@@ -715,6 +724,12 @@
                                                         "destination": [
                                                             "obj-code",
                                                             2
+                                                        ],
+                                                        "midpoints": [
+                                                            445.5,
+                                                            109.0,
+                                                            301.9,
+                                                            109.0
                                                         ]
                                                     }
                                                 },
@@ -727,6 +742,12 @@
                                                         "destination": [
                                                             "obj-code",
                                                             1
+                                                        ],
+                                                        "midpoints": [
+                                                            233.5,
+                                                            97.0,
+                                                            165.7,
+                                                            97.0
                                                         ]
                                                     }
                                                 },
